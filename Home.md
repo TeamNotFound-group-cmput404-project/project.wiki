@@ -2,3 +2,4 @@ Welcome to the project wiki!
 
 **Project Part 1 Deliverables:**
 1. [User Stories](https://github.com/TeamNotFound-group-cmput404-project/project/wiki/User-Stories-and-Product-Backlog)
+1. [UI Mockups](https://www.figma.com/file/TBGCdIjJohTasyE1SewXXs/project(draft)?node-id=0%3A1)
