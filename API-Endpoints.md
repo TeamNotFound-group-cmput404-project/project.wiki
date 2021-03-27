@@ -53,7 +53,6 @@
       - GET: Get profile by author ID
     - Example:
       GET https://iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c
-'''javascript
     {"user_type": "author",
     "uid": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c",
     "display_name": "qianxi2",
@@ -61,5 +60,5 @@
     "github": "https://github.com/TeamNotFound-group-cmput404-project/project",
     "url": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c"
      }
-'''
+
 ****
