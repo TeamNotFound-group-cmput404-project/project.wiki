@@ -41,16 +41,19 @@
 * Comments
       - URL:/author/{author_id}/posts/{post_id}/comments
          - GET: Get commets by post ID and author ID
+         - POST: send a comment object to {post_id} and {author_id} 
 ****
 * Likes
      - URL:/author/{author_id}/posts/{post_id}/likes
        - GET: get a list of likes from on author_id’s post post_id
+       - POST: send a like object to {post_id} and {author_id} 
 ****
 * Author
     - URL:/author/{AUTHOR_ID}/
       - GET: Get profile by author ID
     - Example:
       GET https://iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c
+'''
       { "user_type": "author",
     "uid": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c",
     "display_name": "qianxi2",
@@ -58,4 +61,5 @@
     "github": "https://github.com/TeamNotFound-group-cmput404-project/project",
     "url": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c"
       }
+'''
 ****
