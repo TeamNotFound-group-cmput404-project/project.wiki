@@ -42,24 +42,19 @@
         "author_display_name": "meilin"
     }
 ****
-*Author
-    - URL: ://service/author/{AUTHOR_ID}/
-      - GET: retrieve their profile
+* Author
+    - URL:/author/{AUTHOR_ID}/
+      - GET: Get profile by author ID
       - POST: update profile
-    - Example Format:
+    - Example:
+      GET https://iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c
       #+BEGIN_SRC json
-      {
-          "type":"author",
-          # ID of the Author
-          "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-          # the home host of the author
-          "host":"http://127.0.0.1:5454/",
-          # the display name of the author
-          "displayName":"Lara Croft",
-          # url to the authors profile
-          "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-          # HATEOS url for Github API
-          "github": "http://github.com/laracroft"
+      { "user_type": "author",
+    "uid": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c",
+    "display_name": "qianxi2",
+    "host": "iconicity-test-a.herokuapp.com",
+    "github": "https://github.com/TeamNotFound-group-cmput404-project/project",
+    "url": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c"
       }
       #+END_SRC
 ****
