@@ -6,7 +6,7 @@
     - Be aware that Posts can be images that need base64 decoding.
       - posts can also hyperlink to images that are public
     - Example:
-      {
+      '''yaml{
         "post_id": "f5aa6025-27a8-4c9f-aeb3-842ec8acc62e",
         "title": "test",
         "type": "post",
@@ -37,6 +37,7 @@
         "comments": [],
         "author_display_name": "meilin"
     }
+'''
 ****
 * Comments
       - URL:/author/{author_id}/posts/{post_id}/comments
