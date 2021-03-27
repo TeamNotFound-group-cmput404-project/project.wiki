@@ -1,6 +1,8 @@
 * Post    
+    - URL: /posts/
+      - GET all public posts
     - URL:/author/{AUTHOR_ID}/posts/{POST_ID}
-      - GET get the public post
+      - GET get the post by author ID and post ID 
     - Creation URL :/author/{AUTHOR_ID}/posts/
       - GET get recent posts of author
     - Be aware that Posts can be images that need base64 decoding.
@@ -44,6 +46,7 @@
      - URL:/author/{author_id}/posts/{post_id}/comments
         - GET: Get commets by post ID and author ID
         - POST: send a comment object to {post_id} and {author_id} 
+    Example:
 ****
 * Likes
      - URL:/author/{author_id}/posts/{post_id}/likes
@@ -51,6 +54,8 @@
        - POST: send a like object to {post_id} and {author_id} 
 ****
 * Author
+    - URL: /author/
+      - GET: get all authors
     - URL:/author/{AUTHOR_ID}/
       - GET: Get profile by author ID
     - Example:
