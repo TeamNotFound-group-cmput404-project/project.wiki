@@ -58,7 +58,38 @@
       }
       #+END_SRC
 ****
-
+* Followers
+    - URL:/author/{AUTHOR_ID}/followers
+      - GET: get a list of authors who are their followers
+    - URL:/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
+      - DELETE: remove a follower
+      - PUT: Add a follower (must be authenticated)
+      - GET check if follower
+    - Example: GET ://author/{AUTHOR_ID}/followers
+      #+BEGIN_SRC json
+      {
+          "type": "followers",      
+          "items":[
+              {
+                  "type":"author",
+                  "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                  "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                  "host":"http://127.0.0.1:5454/",
+                  "displayName":"Greg Johnson",
+                  "github": "http://github.com/gjohnson"
+              },
+              {
+                  "type":"author",
+                  "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+                  "host":"http://127.0.0.1:5454/",
+                  "displayName":"Lara Croft",
+                  "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+                  "github": "http://github.com/laracroft"
+              }
+          ]
+      }
+      #+END_SRC
+****
 
 URL : https://iconicity-test-a.herokuapp.com/posts/<br>
 METHOD : GET<br>
