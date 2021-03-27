@@ -6,7 +6,8 @@
     - Be aware that Posts can be images that need base64 decoding.
       - posts can also hyperlink to images that are public
     - Example:
-      {
+```json 
+{
         "post_id": "f5aa6025-27a8-4c9f-aeb3-842ec8acc62e",
         "title": "test",
         "type": "post",
@@ -36,7 +37,8 @@
         "like_count": 0,
         "comments": [],
         "author_display_name": "meilin"
-    }
+}
+```
 ****
 * Comments
       - URL:/author/{author_id}/posts/{post_id}/comments
@@ -53,12 +55,12 @@
       - GET: Get profile by author ID
     - Example:
       GET https://iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c
-    {"user_type": "author",
+    ```json{"user_type": "author",
     "uid": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c",
     "display_name": "qianxi2",
     "host": "iconicity-test-a.herokuapp.com",
     "github": "https://github.com/TeamNotFound-group-cmput404-project/project",
     "url": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c"
-     }
+     }```
 
 ****
