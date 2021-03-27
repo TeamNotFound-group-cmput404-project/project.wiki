@@ -10,7 +10,6 @@
     - Be aware that Posts can be images that need base64 decoding.
       - posts can also hyperlink to images that are public
     - Example:
-    #+BEGIN_SRC json
       {
         "post_id": "f5aa6025-27a8-4c9f-aeb3-842ec8acc62e",
         "title": "test",
@@ -41,7 +40,7 @@
         "like_count": 0,
         "comments": [],
         "author_display_name": "meilin"
-    }#+END_SRC
+    }
 ****
 
 
