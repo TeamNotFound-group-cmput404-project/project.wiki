@@ -41,9 +41,9 @@
 ```
 ****
 * Comments
-      - URL:/author/{author_id}/posts/{post_id}/comments
-         - GET: Get commets by post ID and author ID
-         - POST: send a comment object to {post_id} and {author_id} 
+     - URL:/author/{author_id}/posts/{post_id}/comments
+        - GET: Get commets by post ID and author ID
+        - POST: send a comment object to {post_id} and {author_id} 
 ****
 * Likes
      - URL:/author/{author_id}/posts/{post_id}/likes
