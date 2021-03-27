@@ -41,6 +41,15 @@
         "author_display_name": "meilin"
     }
 ****
+* Comments
+      - URL:/author/{author_id}/posts/{post_id}/comments
+         - GET: Get commets by post ID and author ID
+         - POST: add comments to the post.
+****
+* Likes
+     - URL:/author/{author_id}/posts/{post_id}/likes
+       - GET: get a list of likes from on author_id’s post post_id
+****
 * Author
     - URL:/author/{AUTHOR_ID}/
       - GET: Get profile by author ID
@@ -57,6 +66,7 @@
       }
       #+END_SRC
 ****
+
 * Followers(???)
     - URL:/author/{AUTHOR_ID}/followers
       - GET: get a list of authors who are their followers
@@ -120,12 +130,7 @@
       }
       #+END_SRC
 ****
-
-URL : https://iconicity-test-a.herokuapp.com/posts/<br>
-METHOD : GET<br>
-DESCRIPTION : Get all public posts<br>
-
-***
+*
 URL : https://iconicity-test-a.herokuapp.com/<str:author_id>/friendposts/<br>
 METHOD : GET<br>
 DESCRIPTION : Get all external posts visible to this author<br>
