@@ -55,7 +55,8 @@
       - GET: Get profile by author ID
     - Example:
       GET https://iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c
-    ```json{"user_type": "author",
+```json
+    {"user_type": "author",
     "uid": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c",
     "display_name": "qianxi2",
     "host": "iconicity-test-a.herokuapp.com",
@@ -63,4 +64,3 @@
     "url": "iconicity-test-a.herokuapp.com/author/994fde4e-6d46-4ac1-9d85-c826a469122c"
      }```
 
-****
