@@ -1,4 +1,4 @@
-*** Post    
+* Post    
     - URL:/author/{AUTHOR_ID}/posts/{POST_ID}
       - GET get the public post
       - POST update the post (must be authenticated)
@@ -41,6 +41,7 @@
         "comments": [],
         "author_display_name": "meilin"
     }
+****
 
 
 
