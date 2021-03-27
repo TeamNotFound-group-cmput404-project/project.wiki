@@ -3,7 +3,6 @@
       - GET get the public post
       - POST update the post (must be authenticated)
       - DELETE remove the post
-      - PUT create a post with that post_id
     - Creation URL :/author/{AUTHOR_ID}/posts/
       - GET get recent posts of author
       - POST create a new post but generate a post_id
@@ -58,12 +57,11 @@
       }
       #+END_SRC
 ****
-* Followers
+* Followers(???)
     - URL:/author/{AUTHOR_ID}/followers
       - GET: get a list of authors who are their followers
     - URL:/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
       - DELETE: remove a follower
-      - PUT: Add a follower (must be authenticated)
       - GET check if follower
     - Example: GET ://author/{AUTHOR_ID}/followers
       #+BEGIN_SRC json
@@ -87,6 +85,38 @@
                   "github": "http://github.com/laracroft"
               }
           ]
+      }
+      #+END_SRC
+****
+* FriendRequest
+    - This allows someone to follow you, so you can send them your posts.
+    - Sent to inbox
+    - Example format:
+      #+BEGIN_SRC json
+      {
+          "type": "Follow",      
+          "summary":"Greg wants to follow Lara",
+          "actor":{
+              "type":"author",
+              "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+              "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+              "host":"http://127.0.0.1:5454/",
+              "displayName":"Greg Johnson",
+              "github": "http://github.com/gjohnson"
+          },
+          "object":{
+              "type":"author",
+              # ID of the Author
+              "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+              # the home host of the author
+              "host":"http://127.0.0.1:5454/",
+              # the display name of the author
+              "displayName":"Lara Croft",
+              # url to the authors profile
+              "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+              # HATEOS url for Github API
+              "github": "http://github.com/laracroft"
+          }
       }
       #+END_SRC
 ****
