@@ -42,7 +42,7 @@
         "author_display_name": "meilin"
     }
 ****
-*** Author
+*Author
     - URL: ://service/author/{AUTHOR_ID}/
       - GET: retrieve their profile
       - POST: update profile
