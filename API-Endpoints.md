@@ -42,16 +42,15 @@
 }
 ```
 ****
-* Comments
-     - URL:/author/{author_id}/posts/{post_id}/comments
-        - GET: Get commets by post ID and author ID
-        - POST: send a comment object to {post_id} and {author_id} 
-    Example:
-****
-* Likes
-     - URL:/author/{author_id}/posts/{post_id}/likes
-       - GET: get a list of likes from on author_id’s post post_id
-       - POST: send a like object to {post_id} and {author_id} 
+* Inbox
+     The inbox is all the new posts from who you follow
+     - URL:/author/{AUTHOR_ID}/inbox
+     - GET: if authenticated get a list of posts sent to {AUTHOR_ID}
+     - POST: send a post to the author
+     - if the type is “post” then add that post to the author’s inbox
+     - if the type is “follow” then add that follow is added to the author’s inbox to approve later
+     -if the type is “like” then add that like to the author’s inbox
+
 ****
 * Author
     - URL: /author/
