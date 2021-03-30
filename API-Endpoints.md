@@ -48,7 +48,7 @@
      - POST: send a post to the author
      - if the type is “post” then add that post to the author’s inbox
      - if the type is “follow” then add that follow is added to the author’s inbox to approve later
-     -if the type is “like” then add that like to the author’s inbox
+     - if the type is “like” then add that like to the author’s inbox
 
 ****
 * Author
