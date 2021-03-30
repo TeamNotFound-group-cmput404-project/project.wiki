@@ -43,7 +43,6 @@
 ```
 ****
 * Inbox
-     The inbox is all the new posts from who you follow
      - URL:/author/{AUTHOR_ID}/inbox
      - GET: if authenticated get a list of posts sent to {AUTHOR_ID}
      - POST: send a post to the author
