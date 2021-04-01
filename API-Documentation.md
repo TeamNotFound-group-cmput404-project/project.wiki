@@ -77,5 +77,122 @@
     "github": "https://github.com/MichaelQi11"
      }
 ```
+****
+* Followers
+    - URL:/author/{AUTHOR_ID}/followers
+    - GET: get a list of authors who are their followers
+    - URL:/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
+    - GET check if follower
+    - Example: GET：/author/{AUTHOR_ID}/followers
+```json
+      {
+          "type": "followers",      
+          "items":[
+              {
+                  "type":"author",
+                  "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                  "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+                  "host":"http://127.0.0.1:5454/",
+                  "displayName":"Greg Johnson",
+                  "github": "http://github.com/gjohnson"
+              },
+              {
+                  "type":"author",
+                  "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+                  "host":"http://127.0.0.1:5454/",
+                  "displayName":"Lara Croft",
+                  "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+                  "github": "http://github.com/laracroft"
+              }
+          ]
+      }
+```
 
-
+****
+* FriendRequest
+    - This allows someone to follow you, so you can send them your posts.
+    - Sent to inbox
+    - Example format:
+      ```json
+      {
+          "type": "Follow",      
+          "summary":"Greg wants to follow Lara",
+          "actor":{
+              "type":"author",
+              "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+              "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+              "host":"http://127.0.0.1:5454/",
+              "displayName":"Greg Johnson",
+              "github": "http://github.com/gjohnson"
+          },
+          "object":{
+              "type":"author",
+              # ID of the Author
+              "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+              # the home host of the author
+              "host":"http://127.0.0.1:5454/",
+              # the display name of the author
+              "displayName":"Lara Croft",
+              # url to the authors profile
+              "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+              # HATEOS url for Github API
+              "github": "http://github.com/laracroft"
+          }
+      }
+      ```
+****
+* Comments
+    - URL:/author/{author_id}/posts/{post_id}/comments access
+      - GET get comments of the post
+      - POST if you post an object of "type":"comment", it will add your comment to the post
+    - paginated
+    - example comment:
+      ```json
+      {
+          "type":"comment",
+      	  "author":{
+              "type":"author",
+      	      # ID of the Author (UUID)
+              "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+              # url to the authors information
+              "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+      	      "host":"http://127.0.0.1:5454/",
+      	      "displayName":"Greg Johnson",
+      	      # HATEOS url for Github API
+      	      "github": "http://github.com/gjohnson"
+          }
+          "comment":"Sick Olde English",
+          "contentType":"text/markdown",
+          # ISO 8601 TIMESTAMP
+          "published":"2015-03-09T13:07:04+00:00",
+          # ID of the Comment (UUID)
+          "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments/f6255bb01c648fe967714d52a89e8e9c",
+      }
+     ```
+****
+* Likes
+    - You can like posts and comments
+    - Send them to the inbox
+    - URL:/author/{author_id}/inbox/
+      - POST: send a like object to {author_id}
+    - URL：/author/{author_id}/post/{post_id}/likes
+      - GET a list of likes from other authors on author_id's post post_id
+    - URL:/service/author/{author_id}/post/{post_id}/comments/{comment_id}/likes
+      - GET a list of likes from other authors on author_id's post post_id comment comment_id
+    - Example like object:
+      ```json
+      {
+          "@context": "https://www.w3.org/ns/activitystreams",
+          "summary": "Lara Croft Likes your post",         
+          "type": "Like",
+          "author":{
+              "type":"author",
+              "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+              "host":"http://127.0.0.1:5454/",
+              "displayName":"Lara Croft",
+              "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+              "github":"http://github.com/laracroft"
+          },
+          "object":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e"
+     }
+    ```
