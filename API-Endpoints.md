@@ -51,6 +51,11 @@
      - if the type is “post” then add that post to the author’s inbox
      - if the type is “follow” then add that follow is added to the author’s inbox to approve later
      - if the type is “like” then add that like to the author’s inbox
+     - Note: the POST data should have the format: { "obj": "<a post/follow/like/comment JSON object>"}
+     - for example:
+```json 
+{"obj":"{'context': '', 'summary': 'qianxi6 liked your post.', 'author': {'type': 'author', 'id': 'http://127.0.0.1:8000/author/099c53db-d6ff-47dd-9323-6102ff6fb030', 'url': 'http://127.0.0.1:8000/author/099c53db-d6ff-47dd-9323-6102ff6fb030', 'host': '127.0.0.1:8000', 'displayName': 'qianxi6', 'github': 'https://github.com/TeamNotFound-group-cmput404-project/project'}, 'object': 'http://127.0.0.1:8000/author/099c53db-d6ff-47dd-9323-6102ff6fb030/posts/a941d556-8d01-4098-9651-a5366770dc6c', 'type': 'like'}"}
+```
      - Example: 
       GET https://iconicity-part2.herokuapp.com/author/4d6c1e57-d977-4fed-91fb-691b87a7ccb5/inbox
 ```json
