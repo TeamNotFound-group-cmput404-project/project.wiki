@@ -47,10 +47,17 @@
 * # Inbox
      - URL:/author/{AUTHOR_ID}/inbox
      - GET: if authenticated get a list of posts sent to {AUTHOR_ID}
-     - POST: send a post to the author
-     - if the type is “post” then add that post to the author’s inbox
+     - POST: send a comment, like or follow to the author
+     - if the type is “comment” then add that comment to the author’s inbox 
+       Ex. requests.post(full_postinbox_url, data={"obj":json.dumps(comment_object_serialized)},
+                auth=HTTPBasicAuth(auth_user, auth_pass))
      - if the type is “follow” then add that follow is added to the author’s inbox to approve later
+       Ex. requests.post(full_followee_url, data={"obj":json.dumps(frd_request_objectr_serialized)},
+                auth=HTTPBasicAuth(auth_user, auth_pass))
      - if the type is “like” then add that like to the author’s inbox
+       Ex. requests.post(full_postinbox_url, data={"obj":json.dumps(like_object_serialized)},
+                auth=HTTPBasicAuth(auth_user, auth_pass))
+       The detailed structure of each project can be found in the following specific sections.
      - Example: 
       GET https://iconicity-part2.herokuapp.com/author/4d6c1e57-d977-4fed-91fb-691b87a7ccb5/inbox
 ```json
