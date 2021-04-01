@@ -1,4 +1,4 @@
-* # **Post    **
+* # Post    
     - URL: /posts/
       - GET all public posts
     - URL:/author/{AUTHOR_ID}/posts/{POST_ID}
