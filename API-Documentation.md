@@ -145,7 +145,6 @@
     - URL:/author/{author_id}/posts/{post_id}/comments
       - GET get comments of the post
       - POST if you post an object of "type":"comment", it will add your comment to the post
-    - paginated
     - example comment:
       ```json
       {
