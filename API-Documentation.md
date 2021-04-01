@@ -44,7 +44,7 @@
 }
 ```
 ****
-* # Inbox
+* ### Inbox
      - URL:/author/{AUTHOR_ID}/inbox
      - GET: if authenticated get a list of posts sent to {AUTHOR_ID}
      - POST: send a comment, like or follow to the author
@@ -68,7 +68,7 @@
 ```
 
 ****
-* # Author
+* ### Author
     - URL: /author/
       - GET: get all authors
     - URL:/author/{AUTHOR_ID}/
@@ -85,7 +85,7 @@
      }
 ```
 ****
-* # Followers
+* ### Followers
     - URL:/author/{AUTHOR_ID}/followers
     - GET: get a list of authors who are their followers
     - URL:/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
@@ -116,7 +116,7 @@
 ```
 
 ****
-* # FriendRequest
+* ### FriendRequest
     - This allows someone to follow you, so you can send them your posts.
     - Sent to inbox
     - Example format:
@@ -148,7 +148,7 @@
       }
       ```
 ****
-* # Comments
+* ### Comments
     - URL:/author/{author_id}/posts/{post_id}/comments
       - GET get comments of the post
       - POST if you post an object of "type":"comment", it will add your comment to the post
@@ -176,7 +176,7 @@
       }
      ```
 ****
-* # Likes
+* ### Likes
     - You can like posts and comments
     - Send them to the inbox
     - URL:/author/{author_id}/inbox/
