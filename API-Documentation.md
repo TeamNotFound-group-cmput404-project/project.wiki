@@ -176,8 +176,6 @@
       - POST: send a like object to {author_id}
     - URL：/author/{author_id}/post/{post_id}/likes
       - GET a list of likes from other authors on author_id's post post_id
-    - URL:/service/author/{author_id}/post/{post_id}/comments/{comment_id}/likes
-      - GET a list of likes from other authors on author_id's post post_id comment comment_id
     - Example like object:
       ```json
       {
