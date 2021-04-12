@@ -7,3 +7,6 @@ Welcome to the project wiki!
 
 **Project Part 2**
 1. [API Documentation](https://github.com/TeamNotFound-group-cmput404-project/project/wiki/API-Documentation)
+
+**Project Part 3**
+1. [API Documentation](https://github.com/TeamNotFound-group-cmput404-project/project/wiki/API-Documentation)
