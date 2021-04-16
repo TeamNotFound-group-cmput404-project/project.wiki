@@ -1,4 +1,3 @@
-# Ajax Documentation
 ## Pagination Basics (https://pytutorial.com/how-to-make-a-pagination-with-django-and-ajaxjquery)
 * ### view.py 
 ```python
