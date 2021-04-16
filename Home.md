@@ -10,3 +10,4 @@ Welcome to the project wiki!
 
 **Project Part 3**
 1. [API Documentation](https://github.com/TeamNotFound-group-cmput404-project/project/wiki/API-Documentation)
+2. [Ajax Documentation](https://github.com/TeamNotFound-group-cmput404-project/project/wiki/Ajax-Documentation)
